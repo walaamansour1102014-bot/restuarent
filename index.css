@@ -1,0 +1,148 @@
+/* ========== Global Styles ========== */
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background-color: #0d0d0d;
+    color: #fff;
+}
+
+/* Link Styles */
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hero Header */
+header.hero {
+    background-image: url("https://images.pexels.com/photos/769289/pexels-photo-769289.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+header.hero .hero-overlay {
+    background: rgba(0,0,0,0.5);
+    padding: 50px;
+    text-align: center;
+}
+header.hero h1 {
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: 2px;
+}
+header.hero p {
+    font-size: 1.4rem;
+    margin: 20px 0;
+}
+.hero-btn {
+    padding: 12px 30px;
+    background: linear-gradient(45deg, #f5c518, #ff8c00);
+    color: #000;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.hero-btn:hover {
+    transform: scale(1.1);
+}
+
+/* Navigation */
+.lux-nav {
+    background: #111;
+    text-align: center;
+    padding: 15px 0;
+}
+.lux-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.lux-nav ul li {
+    display: inline-block;
+    margin: 0 25px;
+}
+.lux-nav ul li a {
+    color: #f5c518;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.lux-nav ul li a:hover {
+    color: #fff;
+    letter-spacing: 1px;
+}
+
+/* Section Background Images */
+.section-img {
+    background-size: cover;
+    background-position: center;
+    padding: 80px 20px;
+    position: relative;
+    text-align: center;
+}
+.section-overlay {
+    background: rgba(0,0,0,0.5);
+    padding: 40px;
+    border-radius: 15px;
+    display: inline-block;
+}
+.starters-section { background-image: url("https://cdn.pixabay.com/photo/2016/03/05/19/02/salad-1238242_1280.jpg"); }
+.main-section { background-image: url("https://cdn.pixabay.com/photo/2016/03/05/19/02/pasta-1238244_1280.jpg"); }
+.desserts-section { background-image: url("https://cdn.pixabay.com/photo/2017/05/07/08/56/dessert-2293044_1280.jpg"); }
+
+.section-img h2 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #f5c518;
+}
+.menu-list li {
+    font-size: 1.3rem;
+    margin: 10px 0;
+}
+
+/* Buttons */
+.menu-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #f5c518, #ff8c00);
+    color: #000;
+    cursor: pointer;
+    transition: transform 0.3s, opacity 0.3s;
+}
+.menu-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* About Section */
+.about-lux {
+    padding: 60px 20px;
+    background: #111;
+    text-align: center;
+}
+.about-lux h2 { color: #f5c518; font-size: 2.5rem; }
+.about-lux p { font-size: 1.2rem; max-width: 700px; margin: 20px auto; }
+
+/* Contact & Footer */
+.contact-lux, .footer-lux {
+    background: #000;
+    text-align: center;
+    padding: 50px 20px;
+}
+.contact-lux h2 { color: #f5c518; font-size: 2rem; margin-bottom: 20px; }
+.footer-lux p { opacity: 0.7; }
+
+/* Responsive */
+@media (max-width: 768px){
+    header.hero h1 { font-size: 2.5rem; }
+    header.hero p { font-size: 1.1rem; }
+    .lux-nav ul li { display: block; margin: 10px 0; }
+    .section-img h2 { font-size: 2rem; }
+}
